@@ -7,15 +7,17 @@ local B = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/"
 local look = {}
 for i = 1, #B do look[string.sub(B, i, i)] = i - 1 end
 local function b64dec(data)
-	local out, bits, nbits = {}, 0, 0
+	local out, acc, nbits = {}, 0, 0
 	for i = 1, #data do
 		local v = look[string.sub(data, i, i)]
 		if v then
-			bits = bits * 64 + v
+			acc = acc * 64 + v
 			nbits = nbits + 6
-			if nbits >= 8 then
+			while nbits >= 8 do
 				nbits = nbits - 8
-				out[#out + 1] = string.char(math.floor(bits / 2 ^ nbits) % 256)
+				local p = 2 ^ nbits
+				out[#out + 1] = string.char(math.floor(acc / p) % 256)
+				acc = acc % p
 			end
 		end
 	end
