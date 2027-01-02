@@ -1,9 +1,9 @@
-# BSS Farm
+# napas
 
-Простой авто-фарм с меню для **Bee Swarm Simulator** (Roblox).
-A simple auto farm with a GUI for **Bee Swarm Simulator** (Roblox).
+Авто-фарм с меню для **Bee Swarm Simulator** (Roblox).
+An auto farm with a GUI for **Bee Swarm Simulator** (Roblox).
 
-Автор / Author: **drofix228**
+Автор / Author: **drofix228** · Версия / Version: **11**
 
 ---
 
@@ -16,27 +16,31 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/drofix228/bss-farm/ma
 ```
 
 - Окно скрывается и показывается клавишей **RightShift** (правый Shift).
+- Поиск по настройкам: **Ctrl+K**.
 - Языки меню: English, Русский, Español.
+- Раньше скрипт назывался BSS Farm. Ссылка та же, старые настройки сохраняются.
 
 ## 🇷🇺 Что умеет
 
 - Фарм поля: ходит и собирает пыльцу, копает.
-- Токены, капли (Star Shower, Coconut Combo, снежинки и т.д.) с приоритетами.
-- Ростки (sprouts) и грибы (puffshrooms) + сбор лута с них.
-- Bloom и лепестки.
-- Плантеры: ставит, собирает.
-- Мёд: сдаёт в улей, шарик на улье, конвертеры.
-- Квесты, мобы, аномалии.
-- Автоматы (диспенсеры): узнаёт, сколько осталось, и летит только когда готово.
-- Движение: полёт и скорость с регулировкой.
+- Токены и падающие предметы (Star Shower, Combo Coconuts, метеориты, Lobs, снежинки).
+- Приоритеты списком: порядок меняется стрелками или перетаскиванием.
+- Ростки, грибы и блумы вместе с лутом.
+- Горшки: ставит, собирает, фармит нектар.
+- Мёд: сдаёт в улей, шарик на улье, конвертеры, смена маски на время сдачи.
+- Квесты, мобы, боссы, аномалии, события Beesmas.
+- Автоматы: узнаёт, сколько осталось, и летит, только когда готово.
+- Отчёты в твой Discord. По умолчанию выключены.
 - Анти-лаг: прячет лишнее для FPS.
-- Защита от «отката»: если игра откидывает назад или не засчитывает токены, скрипт минуту идёт медленнее.
+- Шесть тем окна, сразу стоит «Готика».
+
+Своя картинка на главной: положи `napas-picture.png` в папку workspace экзекутора.
 
 ## ⚠️ Важно
 
 - За сторонние скрипты в Roblox **банят**. Запускай на запасном аккаунте.
-- Код **упакован, но не спрятан**: он разворачивается в открытый скрипт. Это защита от простого копирования, не от всех.
-- В настоящей игре версия ещё не проверялась полностью — только в тестовой имитации.
+- Версия 11 проверена только в симуляции, в настоящей игре ещё нет.
+- Код упакован. Это мешает просто скопировать его, но полностью не прячет.
 
 ---
 
@@ -49,27 +53,31 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/drofix228/bss-farm/ma
 ```
 
 - Toggle the window with **RightShift**.
+- Search the settings with **Ctrl+K**.
 - Menu languages: English, Русский, Español.
+- The script used to be called BSS Farm. The link is the same and your settings are kept.
 
 ## 🇬🇧 Features
 
 - Field farming: walks, collects pollen, digs.
-- Tokens and drops (Star Shower, Coconut Combo, snowflakes, …) with priorities.
-- Sprouts and puffshrooms, including their loot.
-- Blooms and petals.
-- Planters: place and harvest.
-- Honey: hive trips, hive balloon, converters.
-- Quests, mobs, anomalies.
-- Dispensers: reads the time left and only flies there when ready.
-- Movement: fly and walk speed with sliders.
+- Tokens and falling items (Star Shower, Combo Coconuts, meteors, Lobs, snowflakes).
+- Priorities as a list: reorder with arrows or by dragging.
+- Sprouts, puffshrooms and blooms, including their loot.
+- Planters: places, harvests, farms nectar.
+- Honey: hive trips, hive balloon, converters, mask change while converting.
+- Quests, mobs, bosses, anomalies, Beesmas events.
+- Dispensers: reads the time left and only goes there when ready.
+- Reports to your own Discord. Off by default.
 - Anti-lag options for FPS.
-- Pull-back guard: slows down for a minute if the game pushes you back or does not count tokens.
+- Six window themes, Gothic by default.
+
+Your own picture on the home page: put `napas-picture.png` into the executor's workspace folder.
 
 ## ⚠️ Notes
 
 - Third-party scripts can get your Roblox account **banned**. Use an alt account.
-- The code is **packed, not hidden** — it unpacks to an open script. This only stops lazy copying.
-- Not fully tested in the live game yet, only in a simulation.
+- Version 11 has only been tested in a simulation, not in the live game yet.
+- The code is packed. This stops lazy copying but does not fully hide it.
 
 ---
 
